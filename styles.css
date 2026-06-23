@@ -1,0 +1,29 @@
+.error {
+  color: red;
+}
+
+.success {
+  color: green;
+  font-weight: bold;
+}
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    display: flex;
+    width: 500px;
+    border: 1px solid black;
+    padding: 20px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+input {
+    width: 300px;
+    border: 1px solid black;
+    padding: 5px;
+    border-radius: 5px;
+    margin-top: 5px;
+}
